@@ -73,4 +73,4 @@ Open http://127.0.0.1:5000. InsightFace may download `buffalo_sc` model files on
 - A real deployment needs a separate security, privacy, and biometric validation review.
 
 ## Team project
-Developed as a university team project. Individual responsibilities should be described separately and only where confirmed by the contributor.
+Developed as a university team project.
